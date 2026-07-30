@@ -1,0 +1,17 @@
+### Modifications from Spring 2019 version ###
++ Ex1.1
+ -> remove the dimensions in question
+ -> change the given coeffs and range
+
++ Ex1.2 - 1.6
+ -> change the epsilon for added noise
+ -> change the give coeffs
+
++ Ex2.3 
+ -> Add
+
++ Ex2.5 
+ -> Different data
+
++ Ex3
+ -> Data file on that website is gone so will add it to Canvas
