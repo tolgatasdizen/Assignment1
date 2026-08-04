@@ -1,9 +1,0 @@
-### Notes on correction versions: ###
-+ Version 1:
-    -> Updated the language of question 1.6
-
-+ Version 2:
-    -> Changed the dimension of variables in question 2.3 to match that of the predefined function above
-
-+ Version 3:
-    -> Fixed the batch shuffling creation in question 2.5
